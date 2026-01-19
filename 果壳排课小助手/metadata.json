@@ -1,0 +1,7 @@
+{
+  "name": "果壳排课小助手",
+  "description": "为果壳 MBA 学子设计的 2025-2026 春季学期课程规划工具，支持学分自动计算与 AI 排课建议。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
